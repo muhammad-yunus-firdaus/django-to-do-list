@@ -86,7 +86,4 @@ python manage.py runserver
 ```
 Akses aplikasi melalui browser di `http://127.0.0.1:8000/`.
 
----
-
-## Lisensi
-Proyek ini dilisensikan di bawah lisensi [MIT](LICENSE)
+-----
